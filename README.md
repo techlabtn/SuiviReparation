@@ -4,7 +4,7 @@ Application web **mobile-first** conçue par **TechLab** (*Un problème concret 
 
 À la réception d'un appareil, l'atelier génère un ticket en quelques secondes. Le client suit l'avancement en direct depuis son téléphone via un **QR Code**, un **lien WhatsApp** ou son **code à 4 chiffres** — sans aucun rechargement de page.
 
-🔗 **Démo en ligne :** `https://NOM_TECHLAB.github.io/suivi-reparation/`
+🔗 **Démo en ligne :** `[https://.github.io/suivi-reparation/](https://techlabtn.github.io/SuiviReparation/)`
 
 ---
 
